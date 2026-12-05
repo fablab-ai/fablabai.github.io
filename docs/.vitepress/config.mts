@@ -7,12 +7,8 @@ export default defineConfig({
   title: 'GPNULab｜广师大开源工具箱',
   description:
     'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、开源硬件与虚拟实验工具。开源共享，智创未来。',
-  appearance: false,
   lastUpdated: true,
-  head: [
-    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#145A96' }],
-  ],
+  head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   themeConfig: {
     logo: '/logo.svg',
     siteTitle: 'GPNULab',
@@ -54,7 +50,7 @@ export default defineConfig({
     footer: {
       message: `开源共享 · 智创未来 · <a href="${GITHUB_URL}" target="_blank" rel="noreferrer">GitHub 开源组织</a> · <a href="/projects.html">开源项目</a> · <a href="/about.html">关于我们</a>`,
       copyright:
-        '© 2026 GPNULab 广师大开源工具箱 · 联系邮箱：待公布<br>本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布 · 广东技术师范大学相关单位信息须经授权后展示',
+        '© 2026 GPNULab 广师大开源工具箱 · 联系邮箱：待公布<br>本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布 ',
     },
     socialLinks: [{ icon: 'github', link: GITHUB_URL }],
   },

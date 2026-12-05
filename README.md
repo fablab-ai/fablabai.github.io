@@ -30,7 +30,7 @@ npm run docs:preview
 docs/
 ├── .vitepress/
 │   ├── config.mts      # 站点配置、导航与页脚
-│   └── theme/          # 默认主题入口与科技蓝样式
+│   └── theme/          # 默认主题入口与布局样式（明/暗色随系统与开关切换）
 ├── public/             # Logo、图标等静态资源
 ├── tools/              # 四大工具箱介绍页
 ├── projects.md         # 开源项目目录与集中链接区
