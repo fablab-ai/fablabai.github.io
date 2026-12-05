@@ -30,9 +30,9 @@ npm run docs:preview
 docs/
 ├── .vitepress/
 │   ├── config.mts      # 站点配置、导航与页脚
-│   └── theme/          # 默认主题入口与布局样式（明/暗色随系统与开关切换）
+│   └── theme/          # 默认主题入口与布局样式（默认深色，支持明/暗色切换）
 ├── public/             # Logo、图标等静态资源
-├── tools/              # 四大工具箱介绍页
+├── tools/              # 五类工具介绍页与旧入口兼容页
 ├── projects.md         # 开源项目目录与集中链接区
 ├── about.md            # 关于我们
 └── index.md            # 首页
@@ -49,3 +49,9 @@ docs/
 推送到 `master` 分支后，GitHub Actions 会自动执行 `npm ci` 与 `npm run docs:build`，并将构建产物部署到 GitHub Pages。
 
 首次发布需要在仓库 `Settings → Pages → Build and deployment` 中，将 `Source` 设置为 `GitHub Actions`。
+
+## 首页图片展示
+
+首页胶片图集使用 `docs/public/3d`、`docs/public/web-circuit`、`docs/public/toolbox` 的图片，支持向左循环、暂停和点击查看原图。图片与标题统一维护在 `docs/.vitepress/theme/gallery-images.json`。
+
+轻量 WebP 预览图保存在 `docs/public/gallery` 并随源码提交。更新原图后，可安装 Pillow 并执行 `python3 scripts/build-gallery.py` 重新生成；日常 Node 构建无需 Python。
