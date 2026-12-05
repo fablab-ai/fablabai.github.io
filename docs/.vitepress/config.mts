@@ -6,7 +6,8 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'GPNULab｜广师大开源工具箱',
   description:
-    'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 造物、开源硬件与虚拟实验工具。开源共享，智创未来。',
+    'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 教学、虚拟电路与机器人实验工具。开源共享，智创未来。',
+  appearance: 'dark',
   lastUpdated: true,
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   themeConfig: {
@@ -14,11 +15,11 @@ export default defineConfig({
     siteTitle: 'GPNULab',
     nav: [
       { text: '首页', link: '/' },
-      { text: '3D造物实验室', link: '/tools/3d-lab.html', activeMatch: '^/tools/3d-lab' },
-      { text: 'AI科研', link: '/tools/ai-research.html', activeMatch: '^/tools/ai-research' },
-      { text: '科创课堂', link: '/tools/maker-classroom.html', activeMatch: '^/tools/maker-classroom' },
-      { text: '师范生实践', link: '/tools/teacher-practice.html', activeMatch: '^/tools/teacher-practice' },
-      { text: '虚拟电路实验室', link: '/tools/virtual-lab.html', activeMatch: '^/tools/virtual-lab' },
+      { text: 'AI科研工具箱', link: '/tools/ai-research.html', activeMatch: '^/tools/ai-research' },
+      { text: '科创教学工具箱', link: '/tools/maker-classroom.html', activeMatch: '^/tools/(maker-classroom|teacher-practice)' },
+      { text: '3D教学实验工具', link: '/tools/3d-lab.html', activeMatch: '^/tools/3d-lab' },
+      { text: '虚拟电路实验工具', link: '/tools/virtual-lab.html', activeMatch: '^/tools/virtual-lab' },
+      { text: '虚拟机器人实验工具', link: '/tools/robot-lab.html', activeMatch: '^/tools/robot-lab' },
       { text: '开源项目', link: '/projects.html', activeMatch: '^/projects' },
       { text: '关于我们', link: '/about.html', activeMatch: '^/about' },
     ],
@@ -49,9 +50,9 @@ export default defineConfig({
     sidebarMenuLabel: '目录',
     externalLinkIcon: true,
     footer: {
-      message: `开源共享 · 智创未来 · <a href="${GITHUB_URL}" target="_blank" rel="noreferrer">GitHub 开源组织</a> · <a href="/projects.html">开源项目</a> · <a href="/about.html">关于我们</a>`,
+      message: `开源共享 · 智创未来 · <a href="/projects.html">开源项目</a> · <a href="/about.html">关于我们</a>`,
       copyright:
-        '© 2026 GPNULab 广师大开源工具箱 · 联系邮箱：待公布<br>本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布 ',
+        '© 2026 GPNULab 广师大开源工具箱 · <br>本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布 ',
     },
     socialLinks: [{ icon: 'github', link: GITHUB_URL }],
   },

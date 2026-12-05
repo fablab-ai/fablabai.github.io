@@ -1,10 +1,10 @@
 ---
-title: Web虚拟电路实验室
+title: 虚拟电路实验工具
 description: 面向中小学电子创客教学，提供在线电路设计、元器件与仿真实验能力。
 aside: false
 ---
 
-# Web虚拟电路实验室
+# 虚拟电路实验工具
 
 <p class="gp-page-meta"><span class="status status-plan">规划中</span><span>面向中小学电子创客教学实验</span></p>
 

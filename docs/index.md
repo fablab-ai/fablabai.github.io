@@ -2,107 +2,56 @@
 layout: home
 title: GPNULab｜广师大开源工具箱
 titleTemplate: false
-description: GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 造物、开源硬件与虚拟实验工具。
+description: GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 教学、虚拟电路与机器人实验工具。
 hero:
   name: GPNULab
   text: 广师大开源工具箱
   tagline: >-
     开源共享 · 智创未来<br>
     <span class="gp-hero-en">Open Source Tools for AI &amp; Maker Education</span>
-    <span class="gp-hero-desc">面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 造物、开源硬件与虚拟实验工具。</span>
-  actions:
-    - theme: brand
-      text: 探索工具箱 →
-      link: '#toolboxes'
-    - theme: alt
-      text: GitHub 开源项目
-      link: https://github.com/gpnulab
-      target: _blank
-      rel: noreferrer
+    <span class="gp-hero-desc">让开源技术走进课堂，让创新教育人人可及。</span>
 ---
 
-<p class="gp-quote-strip">让开源技术走进课堂，让创新教育人人可及。</p>
+<script setup>
+import ImageMarquee from './.vitepress/theme/components/ImageMarquee.vue'
+</script>
 
-<section id="toolboxes" class="gp-section">
-  <div class="gp-section-head">
-    <p class="gp-eyebrow">工具箱</p>
-    <h2>开放工具 · 服务教育</h2>
-    <p class="gp-section-lead">面向不同用户，提供简单易用的开源工具。</p>
-  </div>
-  <div class="gp-tool-grid">
-    <a class="gp-tool-card" href="/tools/3d-lab.html">
-      <span class="gp-card-index">01</span>
-      <h3>3D造物实验室</h3>
-      <p class="gp-card-tag">中小学 3D 造物</p>
-      <p>Web 虚拟 3D 造物课堂：生肖主题课程、参数化设计、在线装配与 3D 打印实践。</p>
-      <span class="gp-card-link">了解更多 →</span>
-    </a>
-    <a class="gp-tool-card" href="/tools/ai-research.html">
-      <span class="gp-card-index">02</span>
-      <h3>AI科研工具箱</h3>
-      <p class="gp-card-tag">教师与专家</p>
-      <p>文献梳理、数据分析与科研写作辅助，把重复工作沉淀为可复用的开源工具。</p>
-      <span class="gp-card-link">了解更多 →</span>
-    </a>
-    <a class="gp-tool-card" href="/tools/maker-classroom.html">
-      <span class="gp-card-index">03</span>
-      <h3>科创课堂工具箱</h3>
-      <p class="gp-card-tag">中小学教师</p>
-      <p>课程案例、MicroBlocks 图形化编程、ESP32 开源硬件与 AI 备课支持。</p>
-      <span class="gp-card-link">了解更多 →</span>
-    </a>
-    <a class="gp-tool-card" href="/tools/teacher-practice.html">
-      <span class="gp-card-index">04</span>
-      <h3>师范生实践工具箱</h3>
-      <p class="gp-card-tag">师范生跟岗</p>
-      <p>跟岗任务、备课授课、课堂观察与教学反思，贯通教育实践全过程。</p>
-      <span class="gp-card-link">了解更多 →</span>
-    </a>
-    <a class="gp-tool-card" href="/tools/virtual-lab.html">
-      <span class="gp-card-index">05</span>
-      <h3>Web虚拟电路实验室</h3>
-      <p class="gp-card-tag">电子创客仿真</p>
-      <p>浏览器中的电路设计、元器件与仿真实验，服务中小学电子创客教学。</p>
-      <span class="gp-card-link">了解更多 →</span>
-    </a>
-  </div>
-  <p class="gp-note">首批工具箱正在分阶段建设：当前展示产品定位与功能规划，最新进展与源码入口统一维护在开源项目页。</p>
-</section>
+<ImageMarquee />
 
 <section id="projects" class="gp-section gp-section--tint">
   <div class="gp-section-head">
     <p class="gp-eyebrow">开源项目</p>
-    <h2>热门开源项目</h2>
-    <p class="gp-section-lead">展示 GitHub 上已经存在或正在建设的项目。点击项目可查看详情与统一维护的 GitHub 入口。</p>
+    <h2>五大开源工具</h2>
+    <p class="gp-section-lead">了解五类工具的建设方向与当前进展，查看工具详情、配套资源与统一维护的开源入口。</p>
   </div>
   <div class="gp-project-list">
     <a class="gp-project-row" href="/projects.html#ai-research-toolkit">
-      <span class="gp-project-name">AI科研工具集</span>
-      <span class="gp-project-desc">AI辅助科研工具</span>
+      <span class="gp-project-name">AI科研工具箱</span>
+      <span class="gp-project-desc">文献梳理 · 数据分析 · 科研写作</span>
       <span class="status status-plan">规划中</span>
       <span class="gp-project-arrow">→</span>
     </a>
     <a class="gp-project-row" href="/projects.html#maker-classroom-resources">
-      <span class="gp-project-name">科创课堂资源</span>
-      <span class="gp-project-desc">开源课程与教学案例</span>
+      <span class="gp-project-name">科创教学工具箱</span>
+      <span class="gp-project-desc">科创课程 · 开源硬件 · 师范生实践</span>
       <span class="status status-dev">开发中</span>
       <span class="gp-project-arrow">→</span>
     </a>
-    <a class="gp-project-row" href="/projects.html#microblocks-cases">
-      <span class="gp-project-name">MicroBlocks教学案例</span>
-      <span class="gp-project-desc">图形化编程项目</span>
-      <span class="status status-dev">开发中</span>
-      <span class="gp-project-arrow">→</span>
-    </a>
-    <a class="gp-project-row" href="/projects.html#esp32-hardware">
-      <span class="gp-project-name">ESP32开源硬件</span>
-      <span class="gp-project-desc">硬件设计及程序</span>
+    <a class="gp-project-row" href="/projects.html#3d-lab">
+      <span class="gp-project-name">3D教学实验工具</span>
+      <span class="gp-project-desc">参数化设计 · 在线装配 · 3D 打印</span>
       <span class="status status-dev">开发中</span>
       <span class="gp-project-arrow">→</span>
     </a>
     <a class="gp-project-row" href="/projects.html#web-circuit-lab">
-      <span class="gp-project-name">Web Circuit Lab</span>
-      <span class="gp-project-desc">在线电路编辑与仿真</span>
+      <span class="gp-project-name">虚拟电路实验工具</span>
+      <span class="gp-project-desc">电路设计 · 图形化编程 · 仿真实验</span>
+      <span class="status status-plan">规划中</span>
+      <span class="gp-project-arrow">→</span>
+    </a>
+    <a class="gp-project-row" href="/projects.html#robot-lab">
+      <span class="gp-project-name">虚拟机器人实验工具</span>
+      <span class="gp-project-desc">机器人编程 · 传感器探究 · 任务挑战</span>
       <span class="status status-plan">规划中</span>
       <span class="gp-project-arrow">→</span>
     </a>
@@ -147,5 +96,4 @@ hero:
     <div class="gp-partner"><strong>教育科技企业</strong><span>工具共建<br />场景落地</span></div>
     <div class="gp-partner"><strong>出版社与课程机构</strong><span>教材合作<br />课程资源</span></div>
   </div>
-  <p class="gp-note">合作机构名称与 Logo 将在取得正式授权后展示；当前仅列出合作方向。</p>
 </section>

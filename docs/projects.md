@@ -1,79 +1,81 @@
 ---
 title: 开源项目
-description: GPNULab 开源项目目录：AI科研工具集、科创课堂资源、MicroBlocks教学案例、ESP32开源硬件与 Web Circuit Lab。
+description: GPNULab 五大开源工具：AI科研工具箱、科创教学工具箱、3D教学实验工具、虚拟电路实验工具与虚拟机器人实验工具的建设进展和项目入口。
 aside: false
 ---
 
 # 开源项目
 
-<p class="gp-page-lead">GPNULab 的工具与课程均以开源方式建设。本页集中展示项目状态、建设进展与统一入口，方便教师、开发者与合作伙伴了解并参与项目。</p>
+<p class="gp-page-lead">围绕 AI 科研、科创教学、3D 教学、虚拟电路与虚拟机器人五个方向，集中展示 GPNULab 开源工具的建设进展与相关入口。科创课堂与师范生实践已统一纳入科创教学工具箱。</p>
 
-<p class="gp-status-legend"><span class="status status-published">已发布</span><span class="status status-dev">开发中</span><span class="status status-plan">规划中</span><span>当前项目均处于开发或规划阶段，尚无已发布版本。</span></p>
+<p class="gp-status-legend"><span class="status status-dev">开发中</span><span class="status status-plan">规划中</span><span>当前五类工具均处于开发或规划阶段，尚无已发布版本；产品界面与案例展示不代表已开放在线体验。</span></p>
 
 <div class="gp-proj-grid">
   <article class="gp-proj-card" id="ai-research-toolkit">
     <div class="gp-proj-head">
-      <h2>AI科研工具集</h2>
+      <h2>AI科研工具箱</h2>
       <span class="status status-plan">规划中</span>
     </div>
-    <p class="gp-proj-desc">面向高校教师与科研人员的 AI 辅助科研工具集，覆盖文献梳理、数据分析与科研写作等场景。</p>
+    <p class="gp-proj-desc">面向高校教师、科研人员与专家，围绕文献梳理、数据分析、科研写作与资料归档建设 AI 辅助科研工具。</p>
     <dl class="gp-proj-facts">
       <div><dt>当前进展</dt><dd>需求梳理与工具选型</dd></div>
-      <div><dt>相关工具箱</dt><dd><a href="/tools/ai-research.html">AI科研工具箱</a></dd></div>
+      <div><dt>主要方向</dt><dd>文献梳理 · 数据分析 · 科研写作</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="#links">GitHub 入口 →</a></p>
+    <p class="gp-proj-link"><a href="/tools/ai-research.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
   </article>
 
   <article class="gp-proj-card" id="maker-classroom-resources">
     <div class="gp-proj-head">
-      <h2>科创课堂资源</h2>
+      <h2>科创教学工具箱</h2>
       <span class="status status-dev">开发中</span>
     </div>
-    <p class="gp-proj-desc">面向中小学信息科技课堂的开源课程与教学案例，配套学习单、课堂任务与评价量表。</p>
+    <p class="gp-proj-desc">整合原科创课堂与师范生实践内容，提供科创课程、MicroBlocks 图形化编程、ESP32 开源硬件与 AI 备课支持，衔接跟岗任务、课堂观察和教学反思。</p>
     <dl class="gp-proj-facts">
-      <div><dt>当前进展</dt><dd>首批课程案例建设</dd></div>
-      <div><dt>相关工具箱</dt><dd><a href="/tools/maker-classroom.html">科创课堂工具箱</a></dd></div>
+      <div><dt>当前进展</dt><dd>课程案例建设中；师范生实践模块处于规划阶段</dd></div>
+      <div><dt>主要方向</dt><dd>科创课程 · 开源硬件 · 师范生实践</dd></div>
+      <div id="microblocks-cases"><dt>编程案例</dt><dd>MicroBlocks 教学案例：图形化编程项目与课堂教程</dd></div>
+      <div id="esp32-hardware"><dt>硬件资源</dt><dd>ESP32 开源硬件：教学板方案、示例程序与实验指导</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="#links">GitHub 入口 →</a></p>
+    <p class="gp-proj-link"><a href="/tools/maker-classroom.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
   </article>
 
-  <article class="gp-proj-card" id="microblocks-cases">
+  <article class="gp-proj-card" id="3d-lab">
     <div class="gp-proj-head">
-      <h2>MicroBlocks教学案例</h2>
+      <h2>3D教学实验工具</h2>
       <span class="status status-dev">开发中</span>
     </div>
-    <p class="gp-proj-desc">基于 MicroBlocks 的图形化编程项目与课堂教程，覆盖开源硬件入门与创意制作。</p>
+    <p class="gp-proj-desc">面向中小学 3D 设计与数字造物教学，以生肖造物课程串联浏览器建模、参数化设计、在线装配、结构验证与 3D 打印实践。</p>
     <dl class="gp-proj-facts">
-      <div><dt>当前进展</dt><dd>案例编写与课堂试用</dd></div>
-      <div><dt>相关工具箱</dt><dd><a href="/tools/maker-classroom.html">科创课堂工具箱</a></dd></div>
+      <div><dt>当前进展</dt><dd>平台功能与生肖主题课程案例建设</dd></div>
+      <div><dt>主要方向</dt><dd>参数化设计 · 在线装配 · 3D 打印</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="#links">GitHub 入口 →</a></p>
-  </article>
-
-  <article class="gp-proj-card" id="esp32-hardware">
-    <div class="gp-proj-head">
-      <h2>ESP32开源硬件</h2>
-      <span class="status status-dev">开发中</span>
-    </div>
-    <p class="gp-proj-desc">ESP32 教学板设计、示例程序与实验指导，服务电子创客与物联网入门教学。</p>
-    <dl class="gp-proj-facts">
-      <div><dt>当前进展</dt><dd>硬件方案与示例程序</dd></div>
-      <div><dt>相关工具箱</dt><dd><a href="/tools/maker-classroom.html">科创课堂工具箱</a> · <a href="/tools/virtual-lab.html">Web虚拟电路实验室</a></dd></div>
-    </dl>
-    <p class="gp-proj-link"><a href="#links">GitHub 入口 →</a></p>
+    <p class="gp-proj-link"><a href="/tools/3d-lab.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
   </article>
 
   <article class="gp-proj-card" id="web-circuit-lab">
     <div class="gp-proj-head">
-      <h2>Web Circuit Lab</h2>
+      <h2>虚拟电路实验工具</h2>
       <span class="status status-plan">规划中</span>
     </div>
-    <p class="gp-proj-desc">浏览器端电路编辑与仿真工具，支持元器件连接、基础电路实验与教学任务设计。</p>
+    <p class="gp-proj-desc">面向中小学电子创客教学，展示 2D / 3D 电路设计、MicroBlocks 图形化编程与虚拟实验案例，帮助学生理解电路连接和程序控制。</p>
     <dl class="gp-proj-facts">
-      <div><dt>当前进展</dt><dd>技术选型与原型设计</dd></div>
-      <div><dt>相关工具箱</dt><dd><a href="/tools/virtual-lab.html">Web虚拟电路实验室</a></dd></div>
+      <div><dt>当前进展</dt><dd>研发路线与教学设计；当前展示产品界面与实验案例</dd></div>
+      <div><dt>主要方向</dt><dd>电路设计 · 图形化编程 · 仿真实验</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="#links">GitHub 入口 →</a></p>
+    <p class="gp-proj-link"><a href="/tools/virtual-lab.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
+  </article>
+
+  <article class="gp-proj-card" id="robot-lab">
+    <div class="gp-proj-head">
+      <h2>虚拟机器人实验工具</h2>
+      <span class="status status-plan">规划中</span>
+    </div>
+    <p class="gp-proj-desc">计划在浏览器中提供机器人编程与虚拟实验环境，围绕运动控制、传感器探究、路径规划和任务挑战开展机器人教学。</p>
+    <dl class="gp-proj-facts">
+      <div><dt>当前进展</dt><dd>教学场景与功能规划，暂未发布可用版本</dd></div>
+      <div><dt>主要方向</dt><dd>机器人编程 · 传感器探究 · 任务挑战</dd></div>
+    </dl>
+    <p class="gp-proj-link"><a href="/tools/robot-lab.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
   </article>
 </div>
 

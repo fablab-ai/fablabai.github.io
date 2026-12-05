@@ -1,10 +1,10 @@
 ---
-title: 3D造物实验室
+title: 3D教学实验工具
 description: 面向中小学 3D 设计与数字造物教学，提供 Web 虚拟 3D 造物课堂、生肖主题课程与 3D 打印实践。
 aside: false
 ---
 
-# 3D造物实验室
+# 3D教学实验工具
 
 <p class="gp-page-meta"><span class="status status-dev">开发中</span><span>面向中小学 3D 设计与数字造物教学</span></p>
 
