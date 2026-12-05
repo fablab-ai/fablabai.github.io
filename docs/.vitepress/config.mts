@@ -6,7 +6,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'GPNULab｜广师大开源工具箱',
   description:
-    'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、开源硬件与虚拟实验工具。开源共享，智创未来。',
+    'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 造物、开源硬件与虚拟实验工具。开源共享，智创未来。',
   lastUpdated: true,
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
   themeConfig: {
@@ -14,6 +14,7 @@ export default defineConfig({
     siteTitle: 'GPNULab',
     nav: [
       { text: '首页', link: '/' },
+      { text: '3D造物实验室', link: '/tools/3d-lab.html', activeMatch: '^/tools/3d-lab' },
       { text: 'AI科研', link: '/tools/ai-research.html', activeMatch: '^/tools/ai-research' },
       { text: '科创课堂', link: '/tools/maker-classroom.html', activeMatch: '^/tools/maker-classroom' },
       { text: '师范生实践', link: '/tools/teacher-practice.html', activeMatch: '^/tools/teacher-practice' },

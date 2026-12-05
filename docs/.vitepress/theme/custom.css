@@ -232,6 +232,12 @@ body .VPHome .vp-doc.container {
   gap: 24px;
 }
 
+@media (min-width: 768px) {
+  .gp-tool-grid > .gp-tool-card:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+}
+
 .gp-tool-card {
   position: relative;
   display: flex;
@@ -466,6 +472,44 @@ body .VPHome .vp-doc.container {
   line-height: 1.8;
 }
 
+.gp-shot-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin: 24px 0 8px;
+}
+
+.gp-shot {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  background: var(--vp-c-bg-soft);
+}
+
+.gp-shot--wide {
+  grid-column: 1 / -1;
+}
+
+.gp-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.gp-shot figcaption {
+  padding: 14px 16px;
+  color: var(--vp-c-text-2);
+  font-size: 13px;
+  line-height: 1.75;
+}
+
+.gp-shot figcaption strong {
+  color: var(--vp-c-text-1);
+  font-weight: 600;
+}
+
 body .VPDoc {
   padding-top: 56px;
 }
@@ -684,6 +728,14 @@ body .VPDoc .content {
 
   .gp-tool-grid {
     grid-template-columns: 1fr;
+  }
+
+  .gp-shot-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gp-shot--wide {
+    grid-column: auto;
   }
 
   .gp-project-row {

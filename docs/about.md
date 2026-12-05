@@ -12,11 +12,15 @@ aside: false
 
 GPNULab 关注人工智能、开源硬件与虚拟实验在教育场景中的实际落地。我们希望把分散的工具、课程与教学经验整理为可复用的开源资源，让教师更容易备课，让师范生更快成长，让青少年更早接触真实的创造过程。
 
-第一版网站聚焦品牌介绍、四大工具箱与开源项目展示，暂不提供用户注册、在线支付或社区聊天等功能。
+第一版网站聚焦品牌介绍、五大工具箱与开源项目展示，暂不提供用户注册、在线支付或社区聊天等功能。
 
 ## 我们做什么
 
 <div class="gp-link-grid">
+  <a class="gp-link-card" href="/tools/3d-lab.html">
+    <strong>3D造物实验室</strong>
+    <span>面向中小学的 Web 虚拟 3D 设计与数字造物课堂</span>
+  </a>
   <a class="gp-link-card" href="/tools/ai-research.html">
     <strong>AI科研工具箱</strong>
     <span>服务高校教师、科研人员与专家的科研辅助工具</span>

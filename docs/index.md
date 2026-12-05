@@ -2,14 +2,14 @@
 layout: home
 title: GPNULab｜广师大开源工具箱
 titleTemplate: false
-description: GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、开源硬件与虚拟实验工具。
+description: GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 造物、开源硬件与虚拟实验工具。
 hero:
   name: GPNULab
   text: 广师大开源工具箱
   tagline: >-
     开源共享 · 智创未来<br>
     <span class="gp-hero-en">Open Source Tools for AI &amp; Maker Education</span>
-    <span class="gp-hero-desc">面向教师、师范生与青少年，提供 AI 科研、科创教学、开源硬件与虚拟实验工具。</span>
+    <span class="gp-hero-desc">面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 造物、开源硬件与虚拟实验工具。</span>
   actions:
     - theme: brand
       text: 探索工具箱 →
@@ -30,29 +30,36 @@ hero:
     <p class="gp-section-lead">面向不同用户，提供简单易用的开源工具。</p>
   </div>
   <div class="gp-tool-grid">
-    <a class="gp-tool-card" href="/tools/ai-research.html">
+    <a class="gp-tool-card" href="/tools/3d-lab.html">
       <span class="gp-card-index">01</span>
+      <h3>3D造物实验室</h3>
+      <p class="gp-card-tag">中小学 3D 造物</p>
+      <p>Web 虚拟 3D 造物课堂：生肖主题课程、参数化设计、在线装配与 3D 打印实践。</p>
+      <span class="gp-card-link">了解更多 →</span>
+    </a>
+    <a class="gp-tool-card" href="/tools/ai-research.html">
+      <span class="gp-card-index">02</span>
       <h3>AI科研工具箱</h3>
       <p class="gp-card-tag">教师与专家</p>
       <p>文献梳理、数据分析与科研写作辅助，把重复工作沉淀为可复用的开源工具。</p>
       <span class="gp-card-link">了解更多 →</span>
     </a>
     <a class="gp-tool-card" href="/tools/maker-classroom.html">
-      <span class="gp-card-index">02</span>
+      <span class="gp-card-index">03</span>
       <h3>科创课堂工具箱</h3>
       <p class="gp-card-tag">中小学教师</p>
       <p>课程案例、MicroBlocks 图形化编程、ESP32 开源硬件与 AI 备课支持。</p>
       <span class="gp-card-link">了解更多 →</span>
     </a>
     <a class="gp-tool-card" href="/tools/teacher-practice.html">
-      <span class="gp-card-index">03</span>
+      <span class="gp-card-index">04</span>
       <h3>师范生实践工具箱</h3>
       <p class="gp-card-tag">师范生跟岗</p>
       <p>跟岗任务、备课授课、课堂观察与教学反思，贯通教育实践全过程。</p>
       <span class="gp-card-link">了解更多 →</span>
     </a>
     <a class="gp-tool-card" href="/tools/virtual-lab.html">
-      <span class="gp-card-index">04</span>
+      <span class="gp-card-index">05</span>
       <h3>Web虚拟电路实验室</h3>
       <p class="gp-card-tag">电子创客仿真</p>
       <p>浏览器中的电路设计、元器件与仿真实验，服务中小学电子创客教学。</p>
