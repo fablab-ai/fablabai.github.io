@@ -1,6 +1,6 @@
-# GPNU Lab 知识库
+# GPNULab｜广师大开源工具箱
 
-基于 VitePress 构建的团队知识库，部署在 GitHub Pages。
+GPNULab 官方网站 V1.0，基于 VitePress 构建，部署在 GitHub Pages。
 
 站点地址：<https://gpnulab.github.io>
 
@@ -13,7 +13,7 @@ npm install
 npm run docs:dev
 ```
 
-默认开发地址为 `http://localhost:5173`，开发服务器监听 `0.0.0.0`，局域网设备可通过本机 IP 访问。
+开发服务器监听 `0.0.0.0`，局域网设备可通过本机 IP 访问。
 
 ## 构建与预览
 
@@ -22,21 +22,27 @@ npm run docs:build
 npm run docs:preview
 ```
 
-构建产物输出到 `docs/.vitepress/dist`，预览地址默认为 `http://localhost:4173`。
+构建产物输出到 `docs/.vitepress/dist`。
 
 ## 目录结构
 
 ```text
 docs/
 ├── .vitepress/
-│   ├── config.mts      # 站点配置、导航与侧边栏
-│   └── theme/          # 自定义主题与样式
-├── public/             # 静态资源
-├── guide/              # 使用指南
-├── knowledge/          # 知识内容
-├── about.md
-└── index.md
+│   ├── config.mts      # 站点配置、导航与页脚
+│   └── theme/          # 默认主题入口与科技蓝样式
+├── public/             # Logo、图标等静态资源
+├── tools/              # 四大工具箱介绍页
+├── projects.md         # 开源项目目录与集中链接区
+├── about.md            # 关于我们
+└── index.md            # 首页
 ```
+
+## 链接维护
+
+- GitHub 仓库、问题反馈与在线工具入口统一维护在 `docs/projects.md` 的“链接与入口”一节。
+- 站点级 GitHub 地址与页脚信息维护在 `docs/.vitepress/config.mts`。
+- GitHub Pages 不提供无扩展名路由，配置导航与原始 HTML 中的内部链接需带 `.html`。
 
 ## 发布
 

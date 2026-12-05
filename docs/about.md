@@ -1,42 +1,73 @@
-# 关于本站
+---
+title: 关于我们
+description: 了解 GPNULab 广师大开源工具箱的定位、开源理念、合作方向与联系方式。
+aside: false
+---
 
-GPNU Lab 知识库用于沉淀团队在教学、科研与工程实践中的可复用内容，目标是一个轻量、可持续维护的内部知识站点。
+# 关于我们
 
-## 技术栈
+<p class="gp-page-lead">GPNULab（广师大开源工具箱）是面向教师、师范生与青少年的开源教育工具与资源项目，以“开源共享 · 智创未来”为理念，让开源技术走进课堂。</p>
 
-| 组件 | 说明 |
-| --- | --- |
-| [VitePress](https://vitepress.dev) | 静态站点生成器，Markdown 驱动 |
-| [Vue 3](https://vuejs.org) | 主题与交互基础 |
-| GitHub Actions | 推送后自动构建 |
-| GitHub Pages | 静态站点托管 |
+## 我们是谁
 
-## 目录结构
+GPNULab 关注人工智能、开源硬件与虚拟实验在教育场景中的实际落地。我们希望把分散的工具、课程与教学经验整理为可复用的开源资源，让教师更容易备课，让师范生更快成长，让青少年更早接触真实的创造过程。
 
-```text
-.
-├── docs/
-│   ├── .vitepress/
-│   │   ├── config.mts      # 站点配置与侧边栏
-│   │   └── theme/          # 自定义主题与样式
-│   ├── public/             # 静态资源（logo、favicon）
-│   ├── guide/              # 使用与写作指南
-│   ├── knowledge/          # 知识内容
-│   └── index.md            # 首页
-├── .github/workflows/      # 自动部署工作流
-└── package.json
-```
+第一版网站聚焦品牌介绍、四大工具箱与开源项目展示，暂不提供用户注册、在线支付或社区聊天等功能。
 
-## 维护方式
+## 我们做什么
 
-- 内容以 Markdown 维护，提交到 `master` 分支后自动发布。
-- 新增页面需要在 `docs/.vitepress/config.mts` 中登记侧边栏。
-- 样式与主题变量位于 `docs/.vitepress/theme/custom.css`。
+<div class="gp-link-grid">
+  <a class="gp-link-card" href="/tools/ai-research.html">
+    <strong>AI科研工具箱</strong>
+    <span>服务高校教师、科研人员与专家的科研辅助工具</span>
+  </a>
+  <a class="gp-link-card" href="/tools/maker-classroom.html">
+    <strong>科创课堂工具箱</strong>
+    <span>服务中小学信息科技教师的课程、编程与硬件资源</span>
+  </a>
+  <a class="gp-link-card" href="/tools/teacher-practice.html">
+    <strong>师范生实践工具箱</strong>
+    <span>支持跟岗实践、备课授课、课堂观察与教学反思</span>
+  </a>
+  <a class="gp-link-card" href="/tools/virtual-lab.html">
+    <strong>Web虚拟电路实验室</strong>
+    <span>面向电子创客教学的在线电路设计与仿真实验</span>
+  </a>
+</div>
 
-## 反馈与贡献
+## 开源理念
 
-欢迎通过 [GitHub 仓库](https://github.com/gpnulab/gpnulab.github.io) 提交 Issue 或 Pull Request，指出错误、补充内容或改进排版。
+- 开源共享：开放代码与工具，让成果可以被复用、修改与传播。
+- 社区共创：教师、师范生与开发者共同参与课程、案例和工具建设。
+- 生态合作：连接高校、中小学、开源硬件企业与教育科技伙伴，形成可持续的教育开源生态。
 
-::: tip 内容原则
-优先沉淀经过实践验证的方法，注明适用条件；不确定的内容标注来源与更新时间，避免把猜测写成结论。
-:::
+## 合作方向
+
+- 高校与科研机构：联合研究、学术合作与师范生培养。
+- 中小学：课程共建、教学实践与课堂试点。
+- 开源硬件企业：硬件支持、教学适配与生态共建。
+- 教育科技企业：工具共建与教学场景落地。
+- 出版社与课程机构：教材合作与课程资源建设。
+
+合作机构名称与 Logo 将在取得正式授权后展示。
+
+## 联系我们
+
+联系邮箱：待公布。当前可通过 GitHub 组织与问题反馈入口了解项目进展、提交建议或参与共建。
+
+<div class="gp-link-grid">
+  <a class="gp-link-card" href="/projects.html#links">
+    <strong>GitHub 与问题反馈</strong>
+    <span>统一入口维护在开源项目页</span>
+  </a>
+  <a class="gp-link-card" href="/projects.html">
+    <strong>查看开源项目</strong>
+    <span>了解项目状态与建设进展</span>
+  </a>
+</div>
+
+## 授权与声明
+
+- 本站为 GPNULab 开源项目站点。广东技术师范大学相关单位名称、合作机构名称与 Logo 须经正式授权后展示。
+- 本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布。
+- 页面中的产品规划与项目进度以开源项目页的最新说明为准。

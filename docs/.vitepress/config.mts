@@ -1,61 +1,35 @@
 import { defineConfig } from 'vitepress'
 
+const GITHUB_URL = 'https://github.com/gpnulab'
+
 export default defineConfig({
   lang: 'zh-CN',
-  title: 'GPNU Lab 知识库',
-  description: 'GPNU Lab 团队知识库：大模型基础、提示词工程、RAG、Agent 与工程实践',
+  title: 'GPNULab｜广师大开源工具箱',
+  description:
+    'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、开源硬件与虚拟实验工具。开源共享，智创未来。',
+  appearance: false,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
-    ['meta', { name: 'theme-color', content: '#2563eb' }],
+    ['meta', { name: 'theme-color', content: '#145A96' }],
   ],
   themeConfig: {
     logo: '/logo.svg',
-    siteTitle: 'GPNU Lab 知识库',
+    siteTitle: 'GPNULab',
     nav: [
       { text: '首页', link: '/' },
-      { text: '知识库', link: '/knowledge/', activeMatch: '^/knowledge/' },
-      { text: '使用指南', link: '/guide/', activeMatch: '^/guide/' },
-      { text: '关于', link: '/about' },
+      { text: 'AI科研', link: '/tools/ai-research.html', activeMatch: '^/tools/ai-research' },
+      { text: '科创课堂', link: '/tools/maker-classroom.html', activeMatch: '^/tools/maker-classroom' },
+      { text: '师范生实践', link: '/tools/teacher-practice.html', activeMatch: '^/tools/teacher-practice' },
+      { text: '虚拟电路实验室', link: '/tools/virtual-lab.html', activeMatch: '^/tools/virtual-lab' },
+      { text: '开源项目', link: '/projects.html', activeMatch: '^/projects' },
+      { text: '关于我们', link: '/about.html', activeMatch: '^/about' },
     ],
-    sidebar: {
-      '/guide/': [
-        {
-          text: '使用指南',
-          items: [
-            { text: '知识库介绍', link: '/guide/' },
-            { text: '写作与排版规范', link: '/guide/writing' },
-          ],
-        },
-      ],
-      '/knowledge/': [
-        {
-          text: '知识地图',
-          items: [{ text: '知识库导航', link: '/knowledge/' }],
-        },
-        {
-          text: '大模型基础',
-          items: [{ text: '核心概念', link: '/knowledge/llm-basics' }],
-        },
-        {
-          text: '应用实践',
-          items: [
-            { text: '提示词工程', link: '/knowledge/prompt-engineering' },
-            { text: 'RAG 检索增强生成', link: '/knowledge/rag' },
-            { text: 'Agent 与工具调用', link: '/knowledge/agent' },
-          ],
-        },
-        {
-          text: '工具与资源',
-          items: [{ text: '常用工具清单', link: '/knowledge/tools' }],
-        },
-      ],
-    },
     search: {
       provider: 'local',
       options: {
         translations: {
-          button: { buttonText: '搜索文档', buttonAriaLabel: '搜索文档' },
+          button: { buttonText: '搜索', buttonAriaLabel: '搜索本站' },
           modal: {
             noResultsText: '没有找到相关内容',
             resetButtonTitle: '清除查询条件',
@@ -76,14 +50,12 @@ export default defineConfig({
     },
     returnToTopLabel: '回到顶部',
     sidebarMenuLabel: '目录',
-    darkModeSwitchLabel: '外观',
-    lightModeSwitchTitle: '切换到浅色模式',
-    darkModeSwitchTitle: '切换到深色模式',
     externalLinkIcon: true,
     footer: {
-      message: '基于 VitePress 构建 · 内容持续更新',
-      copyright: '© 2026 GPNU Lab',
+      message: `开源共享 · 智创未来 · <a href="${GITHUB_URL}" target="_blank" rel="noreferrer">GitHub 开源组织</a> · <a href="/projects.html">开源项目</a> · <a href="/about.html">关于我们</a>`,
+      copyright:
+        '© 2026 GPNULab 广师大开源工具箱 · 联系邮箱：待公布<br>本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布 · 广东技术师范大学相关单位信息须经授权后展示',
     },
-    socialLinks: [{ icon: 'github', link: 'https://github.com/gpnulab' }],
+    socialLinks: [{ icon: 'github', link: GITHUB_URL }],
   },
 })
