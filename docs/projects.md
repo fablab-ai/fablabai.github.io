@@ -21,7 +21,7 @@ aside: false
       <div><dt>当前进展</dt><dd>需求梳理与工具选型</dd></div>
       <div><dt>主要方向</dt><dd>文献梳理 · 数据分析 · 科研写作</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="/tools/ai-research.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
+    <p class="gp-proj-link"><a href="/tools/ai-research.html">查看工具详情 →</a> · <a href="#links">仓库与反馈</a></p>
   </article>
 
   <article class="gp-proj-card" id="maker-classroom-resources">
@@ -29,14 +29,14 @@ aside: false
       <h2>科创教学工具箱</h2>
       <span class="status status-dev">开发中</span>
     </div>
-    <p class="gp-proj-desc">整合原科创课堂与师范生实践内容，提供科创课程、MicroBlocks 图形化编程、ESP32 开源硬件与 AI 备课支持，衔接跟岗任务、课堂观察和教学反思。</p>
+    <p class="gp-proj-desc">正在整理科创课程、MicroBlocks 图形化编程案例与 ESP32 硬件实验；备课辅助和师范生跟岗、课堂观察与教学反思支持也在规划中。</p>
     <dl class="gp-proj-facts">
       <div><dt>当前进展</dt><dd>课程案例建设中；师范生实践模块处于规划阶段</dd></div>
       <div><dt>主要方向</dt><dd>科创课程 · 开源硬件 · 师范生实践</dd></div>
       <div id="microblocks-cases"><dt>编程案例</dt><dd>MicroBlocks 教学案例：图形化编程项目与课堂教程</dd></div>
       <div id="esp32-hardware"><dt>硬件资源</dt><dd>ESP32 开源硬件：教学板方案、示例程序与实验指导</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="/tools/maker-classroom.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
+    <p class="gp-proj-link"><a href="/tools/maker-classroom.html">查看工具详情 →</a> · <a href="#links">仓库与反馈</a></p>
   </article>
 
   <article class="gp-proj-card" id="3d-lab">
@@ -49,7 +49,7 @@ aside: false
       <div><dt>当前进展</dt><dd>平台功能与生肖主题课程案例建设</dd></div>
       <div><dt>主要方向</dt><dd>参数化设计 · 在线装配 · 3D 打印</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="/tools/3d-lab.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
+    <p class="gp-proj-link"><a href="/tools/3d-lab.html">查看工具详情 →</a> · <a href="#links">仓库与反馈</a></p>
   </article>
 
   <article class="gp-proj-card" id="web-circuit-lab">
@@ -62,7 +62,7 @@ aside: false
       <div><dt>当前进展</dt><dd>研发路线与教学设计；当前展示产品界面与实验案例</dd></div>
       <div><dt>主要方向</dt><dd>电路设计 · 图形化编程 · 仿真实验</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="/tools/virtual-lab.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
+    <p class="gp-proj-link"><a href="/tools/virtual-lab.html">查看工具详情 →</a> · <a href="#links">仓库与反馈</a></p>
   </article>
 
   <article class="gp-proj-card" id="robot-lab">
@@ -70,22 +70,22 @@ aside: false
       <h2>虚拟机器人实验工具</h2>
       <span class="status status-plan">规划中</span>
     </div>
-    <p class="gp-proj-desc">计划在浏览器中提供机器人编程与虚拟实验环境，围绕运动控制、传感器探究、路径规划和任务挑战开展机器人教学。</p>
+    <p class="gp-proj-desc">展示中职、高职与高校机器人实训案例：用机械臂抓取和码放物块，对比双足机器人的配重与平衡，以及四足机器人的步幅与位移。</p>
     <dl class="gp-proj-facts">
-      <div><dt>当前进展</dt><dd>教学场景与功能规划，暂未发布可用版本</dd></div>
-      <div><dt>主要方向</dt><dd>机器人编程 · 传感器探究 · 任务挑战</dd></div>
+      <div><dt>当前进展</dt><dd>已展示课程界面、实训记录与结果检查示例，暂未开放在线体验</dd></div>
+      <div><dt>主要方向</dt><dd>机械臂搬运 · 双足平衡 · 四足步态</dd></div>
     </dl>
-    <p class="gp-proj-link"><a href="/tools/robot-lab.html">查看工具详情 →</a> · <a href="#links">源码与反馈</a></p>
+    <p class="gp-proj-link"><a href="/tools/robot-lab.html">查看工具详情 →</a> · <a href="#links">仓库与反馈</a></p>
   </article>
 </div>
 
 ## 链接与入口 {#links}
 
-所有 GitHub 仓库、在线工具与文档入口统一维护在本节，不在各页面重复硬编码。项目仓库将随开发进度在 GitHub 组织下逐步开放。
+下方可查看 GPNULab 的 GitHub 主页、本站源码和问题反馈入口。五类工具的独立源码仓库与在线体验入口尚未在本站公布。
 
 <div class="gp-link-grid">
   <a class="gp-link-card no-icon" href="https://github.com/gpnulab" target="_blank" rel="noreferrer">
-    <strong>GitHub 开源组织</strong>
+    <strong>GPNULab 的 GitHub 主页</strong>
     <span>github.com/gpnulab</span>
   </a>
   <a class="gp-link-card no-icon" href="https://github.com/gpnulab/gpnulab.github.io" target="_blank" rel="noreferrer">
@@ -102,4 +102,4 @@ aside: false
   </a>
 </div>
 
-<p class="gp-note">联系邮箱：待公布。各项目仓库地址将在正式开放后补充到本节，请以本节内容为准。</p>
+<p class="gp-note">反馈页面错误时，请附上页面地址、原文和建议改法；提交教学需求时，请注明工具名称和课堂使用场景。</p>

@@ -6,7 +6,7 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'GPNULab｜广师大开源工具箱',
   description:
-    'GPNULab 广师大开源工具箱：面向教师、师范生与青少年，提供 AI 科研、科创教学、3D 教学、虚拟电路与机器人实验工具。开源共享，智创未来。',
+    'GPNULab 广师大开源工具箱：面向教师、科研人员、师范生与青少年，介绍 AI 科研、科创教学、3D 造物、虚拟电路和虚拟机器人五类工具及其建设进展。开源共享，智创未来。',
   appearance: 'dark',
   lastUpdated: true,
   head: [['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }]],
@@ -46,13 +46,23 @@ export default defineConfig({
       text: '最后更新于',
       formatOptions: { dateStyle: 'short', timeStyle: 'short' },
     },
+    notFound: {
+      title: '未找到页面',
+      quote: '请检查网址，或返回首页查找工具和项目。',
+      linkText: '返回首页',
+      linkLabel: '返回首页',
+    },
+    skipToContentLabel: '跳至正文',
+    darkModeSwitchLabel: '外观',
+    darkModeSwitchTitle: '切换至深色模式',
+    lightModeSwitchTitle: '切换至浅色模式',
     returnToTopLabel: '回到顶部',
     sidebarMenuLabel: '目录',
     externalLinkIcon: true,
     footer: {
       message: `开源共享 · 智创未来 · <a href="/projects.html">开源项目</a> · <a href="/about.html">关于我们</a>`,
       copyright:
-        '© 2026 GPNULab 广师大开源工具箱 · <br>本站内容版权归 GPNULab 所有，开源协议将在正式发布时公布 ',
+        '© 2026 GPNULab 广师大开源工具箱<br>各项目的使用与转载条件以其许可说明为准。',
     },
     socialLinks: [{ icon: 'github', link: GITHUB_URL }],
   },

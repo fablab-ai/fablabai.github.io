@@ -9,8 +9,8 @@ aside: false
 <p class="gp-page-meta"><span class="status status-dev">开发中</span><span>面向中小学教师与师范生</span></p>
 
 <div class="gp-lead-card">
-  <p>围绕中小学信息科技与创客课程，提供可直接用于课堂的开源课程案例、图形化编程项目与开源硬件实践方案，同时整合师范生跟岗任务、备课授课、课堂观察与教学反思支持。</p>
-  <p class="gp-lead-meta">相关开源项目：科创课堂资源、MicroBlocks教学案例、ESP32开源硬件 · 当前进展：课程案例建设中</p>
+  <p>围绕中小学信息科技与创客课程，正在整理课程案例、图形化编程项目与开源硬件实验方案。师范生实践模块仍在规划中，拟覆盖跟岗任务、备课、授课、课堂观察与教学反思。</p>
+  <p class="gp-lead-meta">相关开源项目：科创课堂资源、MicroBlocks 教学案例、ESP32 开源硬件 · 当前进展：课程案例建设中</p>
 </div>
 
 ## 目标用户
@@ -22,10 +22,10 @@ aside: false
 
 ## 核心功能
 
-- 课程案例库：覆盖编程、硬件与人工智能启蒙的开源课程与教学案例。
+- 课程案例库：正在整理编程、硬件与人工智能启蒙的开源课程与教学案例。
 - 图形化编程支持：基于 MicroBlocks 的项目教程与课堂示例。
 - 开源硬件实践：ESP32 教学项目、硬件连接说明与示例程序。
-- AI 备课辅助：生成教学提纲、课堂任务与练习建议，由教师审核后使用。
+- AI 备课辅助（规划中）：根据课程目标起草教学提纲、课堂任务和练习题，供教师审核、修改。
 - 素材与任务模板：可复用的课件结构、学习单与评价量表。
 
 ## 应用场景
@@ -47,12 +47,12 @@ aside: false
 - 备课与授课支持：提供教学设计模板、课堂任务与资源建议。
 - 课堂观察与评价：记录课堂观察要点，形成可回溯的过程材料。
 - 教学反思与成长档案：沉淀反思记录，汇总实践成果与改进方向。
-- 资源复用：衔接科创课堂案例与 AI 科研工具，减少重复准备。
+- 资源复用：将科创课程案例改写为试讲教案，根据课堂观察记录调整下一次教学。
 
 ### 实践应用场景
 
 - 教育见习、教育实习与跟岗实践的流程管理。
-- 微格教学与模拟授课的训练与复盘。
+- 微格教学与模拟授课后的回顾和改进。
 - 师范生教学技能竞赛的备赛与磨课。
 - 高校教师与跟岗学校之间的协同指导。
 
@@ -64,16 +64,16 @@ aside: false
     <span>开发中 · 开源课程与教学案例</span>
   </a>
   <a class="gp-link-card" href="/projects.html#microblocks-cases">
-    <strong>MicroBlocks教学案例</strong>
+    <strong>MicroBlocks 教学案例</strong>
     <span>开发中 · 图形化编程项目</span>
   </a>
   <a class="gp-link-card" href="/projects.html#esp32-hardware">
-    <strong>ESP32开源硬件</strong>
-    <span>开发中 · 硬件设计及程序</span>
+    <strong>ESP32 开源硬件</strong>
+    <span>开发中 · 教学板方案与示例程序</span>
   </a>
   <a class="gp-link-card" href="/projects.html#links">
     <strong>全部项目与链接入口</strong>
-    <span>GitHub 仓库、Issues 与文档统一维护</span>
+    <span>查看网站仓库与问题反馈入口</span>
   </a>
 </div>
 
@@ -91,7 +91,7 @@ aside: false
 <div class="gp-link-grid">
   <a class="gp-link-card" href="/projects.html#links">
     <strong>GitHub 与文档入口</strong>
-    <span>集中查看组织、仓库与问题反馈地址</span>
+    <span>查看 GitHub 主页、网站仓库与问题反馈入口</span>
   </a>
   <a class="gp-link-card" href="/projects.html">
     <strong>开源项目总览</strong>

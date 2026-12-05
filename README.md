@@ -52,6 +52,6 @@ docs/
 
 ## 首页图片展示
 
-首页胶片图集使用 `docs/public/3d`、`docs/public/web-circuit`、`docs/public/toolbox` 的图片，支持向左循环、暂停和点击查看原图。图片与标题统一维护在 `docs/.vitepress/theme/gallery-images.json`。
+首页胶片图集使用 `docs/public/edu-3d`、`docs/public/edu-circuit`、`docs/public/edu-robot`、`docs/public/toolbox` 的图片，支持向左循环、暂停和点击查看原图。图片与标题统一维护在 `docs/.vitepress/theme/gallery-images.json`。
 
 轻量 WebP 预览图保存在 `docs/public/gallery` 并随源码提交。更新原图后，可安装 Pillow 并执行 `python3 scripts/build-gallery.py` 重新生成；日常 Node 构建无需 Python。

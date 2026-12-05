@@ -3,7 +3,7 @@ import { computed, nextTick, ref } from 'vue'
 import { withBase } from 'vitepress'
 import collections from '../gallery-images.json'
 
-// Interleave the collections so all three subjects appear at the start.
+// Interleave the collections so all subjects appear at the start.
 const images = Array.from({ length: Math.max(...collections.map(({ files }) => files.length)) }, (_, index) =>
   collections.flatMap(({ directory, label, files }) => files[index] ? [{
     title: files[index][1], label,
@@ -50,10 +50,10 @@ function stepImage(direction: number) {
     <div class="gp-section-head">
       <p class="gp-eyebrow">探索 · 实践 · 创造</p>
       <h2 id="gallery-title">让创意，在实验中发生</h2>
-      <p class="gp-section-lead">从 3D 造物到虚拟电路，从课程设计到实训课堂，看看开源工具里的教学与创造。</p>
+      <p class="gp-section-lead">浏览 3D 造物、虚拟电路、机器人实训与科创课堂的教学画面。</p>
     </div>
     <div class="gp-gallery-toolbar">
-      <span id="gallery-hint">{{ images.length }} 个教学与实验画面 · 点击图片放大浏览</span>
+      <span id="gallery-hint">{{ images.length }} 张教学与实验图片 · 点击放大，使用左右方向键切换</span>
       <button type="button" class="gp-gallery-toggle" :aria-pressed="paused" aria-controls="gallery-track" @click="paused = !paused">
         <span aria-hidden="true">{{ paused ? '▶' : 'Ⅱ' }}</span>
         {{ paused ? '继续滚动' : '暂停滚动' }}
