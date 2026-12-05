@@ -36,7 +36,7 @@ features:
     <strong>使用指南</strong>
     <span>了解本地开发、内容维护与发布流程</span>
   </a>
-  <a class="quick-link" href="/guide/writing">
+  <a class="quick-link" href="/guide/writing.html">
     <strong>写作规范</strong>
     <span>统一标题层级、提示块与代码示例的写法</span>
   </a>

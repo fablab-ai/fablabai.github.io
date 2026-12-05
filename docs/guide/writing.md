@@ -12,7 +12,8 @@
 ## 命名与链接
 
 - 文件名使用小写英文与连字符，例如 `prompt-engineering.md`。
-- 站内链接使用以 `/` 开头的路径，省略 `.html` 后缀，例如 `/knowledge/rag`。
+- 站内链接使用以 `/` 开头的路径。Markdown 链接可以省略 `.html` 后缀，VitePress 会自动补全，例如 `[RAG](/knowledge/rag)`。
+- 直接写在 HTML 片段里的链接不会自动补全后缀，需要写完整路径，例如 `href="/knowledge/rag.html"`。
 - 外部链接直接使用完整 URL，默认会在新标签页打开。
 
 ## 提示块

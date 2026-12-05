@@ -4,7 +4,6 @@ export default defineConfig({
   lang: 'zh-CN',
   title: 'GPNU Lab 知识库',
   description: 'GPNU Lab 团队知识库：大模型基础、提示词工程、RAG、Agent 与工程实践',
-  cleanUrls: true,
   lastUpdated: true,
   head: [
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/favicon.svg' }],
